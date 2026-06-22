@@ -1,4 +1,4 @@
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=339933&height=180&section=header&text=Julia+Souza&fontSize=30&fontColor=fff&animation=twinkling&fontAlignY=35"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=254AA5&height=180&section=header&text=Julia+Souza&fontSize=30&fontColor=fff&animation=twinkling&fontAlignY=35"/>
 
 [![Typing SVG](https://readme-typing-svg.herokuapp.com/?color=CFE0BC&size=35&center=true&vCenter=true&width=1000&lines=HELLO+WORLD!+👋;I'm+Julia+Souza;Software+Engineering+Student;Data+%26+Systems+Intern)](https://git.io/typing-svg)
 
@@ -95,10 +95,10 @@ Currently, my work focuses on **Code, Data, and Business Strategy**. I'm activel
 
 ## Activity
 
-[![Ju's GitHub activity graph](https://github-readme-activity-graph.vercel.app/graph?username=juliasouz&bg_color=20232A&color=339933&line=339933&point=CFE0BC&area=true&hide_border=true)](https://github.com/ashutosh00710/github-readme-activity-graph)
+[![Ju's GitHub activity graph](https://github-readme-activity-graph.vercel.app/graph?username=juliasouz&bg_color=20232A&color=254AA5&line=254AA5&point=CFE0BC&area=true&hide_border=true)](https://github.com/ashutosh00710/github-readme-activity-graph)
 
 <div align="center">
   <img src="https://visitor-badge.laobi.icu/badge?page_id=juliasouz" alt="Visitor Count"/>
 </div>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=339933&height=120&section=footer"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=254AA5&height=120&section=footer"/>
