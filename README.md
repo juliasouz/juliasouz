@@ -4,17 +4,11 @@
 
 ## About Me
 
-Hi! I'm a Software Engineering student, and right now I work with Data Analysis (BI) at SESI/RS, supporting the Digital and ERP Health teams. Day to day, I develop BI solutions from end to end and give support to the MV Protheus ERP.
+Hi! I'm a Software Engineering student, and I currently work with Data Analysis (BI) at SESI/RS, supporting the Digital and ERP Health teams.
 
-My routine goes through extracting and cleaning data with Oracle SQL, writing safe and optimized analytical queries, structuring ETL processes and building dimensional models in Star Schema. After that, in Power BI, I create DAX measures and implement Row-Level Security (RLS), to make sure each piece of information reaches exactly the person who needs it, with no security gaps and no rework.
+I extract and clean data with Oracle SQL, structure ETL processes, build dimensional models in Star Schema, and create DAX measures and Row-Level Security (RLS) in Power BI, so each piece of information reaches exactly the person who needs it. I also mentor fellow interns in SQL and automate workflows in Jira with JQL.
 
-I believe a lot in collaborative growth, so I set aside part of my routine to mentor fellow interns in SQL and database best practices. I have also been dedicating time to automating workflows in Jira with JQL, to take repetitive tasks off the team's plate.
-
-Outside of work, I use personal projects to actually get my hands on Python and REST APIs, always trying to build data analysis solutions that are really scalable. Recently, I built an End to End Data Pipeline for an E-commerce project that sums up this idea well. I modeled the relational (OLTP) architecture and the Raw layer of the Data Warehouse, built a Mock API with FastAPI to simulate transactional data, wrote ingestion routines with idempotency logic (upsert) tested with automated Pytest tests to avoid duplicated data, and closed the cycle with exploratory analysis and dashboards focused on sales KPIs and customer behavior.
-
-My next step is to establish myself in Analytics Engineering and specialize in Business Intelligence, and that is why I am currently studying database architecture, query optimization and Data Storytelling.
-
-My goal is to bring together technique and structure to tell the right story behind each piece of data, with full clarity for whoever consumes that information in the end.
+Outside of work, I use personal projects to get my hands on Python and REST APIs, like an End to End Data Pipeline for an E-commerce project, with a Mock API in FastAPI and ingestion routines tested with Pytest. My next step is to establish myself in Analytics Engineering and specialize in Business Intelligence.
 
 ## Highlighted Projects
 
