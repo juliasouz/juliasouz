@@ -14,7 +14,7 @@ Outside of work, I use personal projects to get my hands on Python and REST APIs
 
 | 🚀 **Project** | 📝 **Description** | 💡 **Features** | 🛠 **Tech Stack** |
 |---------------|-------------------|------------------|-------------------|
-| [**E-commerce End-to-End Data Pipeline**](https://github.com/juliasouz) | Full data pipeline for an e-commerce scenario: relational (OLTP) architecture, Raw layer of a Data Warehouse, and a mock transactional API. | Idempotent (upsert) ingestion validated with automated tests, exploratory analysis, and interactive sales/customer KPI dashboards | `Python`, `FastAPI`, `Pytest`, `Pandas` |
+| [**E-commerce End-to-End Data Pipeline**](https://github.com/juliasouz/ecommerce-pipeline) | Full data pipeline for an e-commerce scenario: relational (OLTP) architecture, Raw layer of a Data Warehouse, and a mock transactional API. | Idempotent (upsert) ingestion validated with automated tests, exploratory analysis, and interactive sales/customer KPI dashboards | `Python`, `FastAPI`, `Pytest`, `Pandas` |
 | [**Automated Stock Analysis**](https://github.com/juliasouz/python-projects/tree/main/Automate%20Tasks%20Project) | Automates fetching stock data, analyzing it, and sending email reports. | Data analysis, email automation | `Python`, `yfinance`, `pyautogui` |
 | [**Machine Learning Hub**](https://github.com/juliasouz/machine-learning-uergs) | Repository with ML projects like House Price Prediction and Neural Networks. | Data visualization, prediction models | `Python`, `scikit-learn`, `TensorFlow` |
 | [**Real-Time Hand Tracker**](https://github.com/juliasouz/real-time-hand-tracking) | Computer vision app that detects and tracks hands via webcam. | Real-time detection, OpenCV integration | `Python`, `OpenCV`, `cvzone` |
